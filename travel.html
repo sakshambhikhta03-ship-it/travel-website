@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="travel.css">
+</head>
+<body>
+
+         <!-- nav section -->                               
+    
+<nav class="navbar">
+
+<div class="nav-logo">
+    <img src="images\travinxtourin.png">
+</div>
+
+<div class="offer-box">
+
+    <div class="offer-text">Offer Available</div>
+
+<div class="nav-timer" id="navtimer"></div>
+</div>
+
+<div class="nav-button">
+    <button>Contact Us</button>
+</div>
+
+</nav>
+
+
+     <!-- hero section -->   
+
+     <section class="section2">
+      
+     <div class="hero-container">
+
+        <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+    </div>
+
+   
+   
+        <div class="hero-text">
+
+            <span class="text-span">Slow Down Look Closer</span>
+
+            <h1>
+                Find Your Way<br>
+                Off the Map
+            </h1>
+
+            <p>
+                We build small-group trips around real terrain —
+                trails we've walked, guides we've vetted, and routes
+                that change with the weather instead of ignoring it.
+            </p>
+
+             <div class="hero-buttons">
+                <button class="hero-button1">Reach Us →</button>
+
+        <button class="hero-button2"><span>Book Now</span></button>
+    </div>
+
+    <!-- hero-form -->
+
+
+
+
+<div class="hero-form" id="hero-form">
+    
+<h2>Plan Your Trip</h2>
+
+  <form action="formvalidation.php" method="post">
+
+
+    <div class="ne-container">
+
+        <div>
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" placeholder="enter name" required>
+      </div>
+
+<div>
+ <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="Email" required>
+    </div>
+    
+
+
+</div>
+
+
+
+    <div class="dropdown">
+      <label for="destination">Destination:</label><br>
+      <select id="destination" name="destination">
+        <option value="shimla">Shimla</option>
+        <option value="goa">Goa</option>
+        <option value="kerala">Kerala</option>
+        <option value="jaipur">Jaipur</option>
+      </select>
+    </div>
+
+   <div class="travel-date">
+      <label for="date">Travel Date:</label><br>
+      <input type="date" id="date" name="travel_date" required>
+    </div>
+
+    <div class="guest-div">
+      <label for="guests">Number of Guests:</label><br>
+      <input type="number" id="guests" name="guests" min="1" value="1">
+   </div>
+
+    <button type="submit" class="btn-form" name="submit-btn" id="submit">Book Now <span>→</span></button>
+  </form>
+
+
+</div>
+
+
+        </div>
+    
+
+
+       
+
+    </div>
+    
+</section>
+
+<!-- popup form -->
+
+<dialog class="form-container" id="form-container">
+
+  
+<div class="container">
+        <div class="dialog-container-div1">
+            <div class="dialog-crousal">
+                <div class="dialog-images">
+
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+                <img src="https://images.unsplash.com/photo-1779610908286-7f4e7cfc6dca?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+            </div>
+            </div>
+
+            <div class="crousal-text">
+                <p>Why thousands trust bharat booking </p>
+                <span>holidays</span>
+            </div>
+        
+        <div>
+            <div class="div1-icons">
+                <div class="icon">
+                    <div>🏠</div>
+                    <p>Trusted by </p>
+                    <p>1000+ agents</p>
+                </div>
+
+                <div class="icon">
+                    <div>🏠</div>
+                    <p>Trusted by </p>
+                    <p>1000+ agents</p>
+                </div>
+
+                <div class="icon">
+                    <div>🏠</div>
+                    <p>Trusted by</p>
+                    <p>1000+ agents</p>
+                </div>
+
+                <div class="icon">
+                    <div>🏠</div>
+                    <p>Trusted by</p>
+                    <p>1000+ agents</p>
+                </div>
+
+                <div class="icon">
+                    <div>🏠</div>
+                    <p>Trusted by</p>
+                    <p>1000+ agents</p>
+                </div>
+
+                
+                
+            </div>
+
+            <div class="text-after-icons"><p>DMC Specialist For Pan India</p></div>
+
+            <div class="text-after-icons2"><p>contact with us: for latest travel deals and offers</p></div>
+
+            <div class="text-after-icons3">
+                <p>+91 9845638285</p>
+                <p><span></span>+91 9845638285 <span></span>+91 9845638285</p>
+                <P><span></span>help@karohelp.com</P>
+            </div>
+        </div>
+        </div>
+
+        
+
+   <div class="dialog-container-div2">
+
+<div class="dialog-container-form">
+
+    <h1>Hurry! fill form and get best travel</h1>
+        <h2>deals</h2>
+
+    <form class="dialog-form" action="formvalidation.php" method="post">
+   
+
+<div class="f-name">
+    <label>name</label>
+    <input type="text" placeholder="enter name" name="name">
+</div>
+
+
+
+<div class="f-mobile-dialcode">
+<div class="f-dialcode">
+    <label>Dial code</label>
+    <input type="number" placeholder="India(+91) " name="dial_code">
+</div>
+
+<div class="f-mobileno">
+    <label>Mobile No</label>
+    <input type="tel" placeholder="Mobile Number" name="mobile_no">
+</div>
+
+</div>
+
+<div class="f-email">
+
+    <label>Email</label>
+    <input type="email" placeholder="Your EmailID" name="email">
+
+</div>
+
+<div class="f-query-traveldate">
+
+<div class="query">
+    <label>Place to visit/query</label>
+    <input type="text" placeholder="Place to visit/query" name="travel_query">
+</div>
+
+<div class="traveldate">
+    <label>Travel Date</label>
+    <input type="date" placeholder="Travel Date" name="travel_date">
+</div>
+
+</div>
+
+
+<div class="f-travells-child">
+
+<div class="travellers">
+    <label>number of travellers</label>
+    <input type="number" placeholder="0" name="travellers">
+</div>
+
+<div class="child-traveller">
+    <label>child-travellers</label>
+    <input type="number" placeholder="0" name="child_travellers">
+</div>
+
+</div>
+
+<button class="form-submit" name="submit-btn" type="submit">Submit</button>
+    </form>
+    <div class="form-footer-text">
+        <h2>get instant response from expert's !!</h2>
+    <p>Approved By</p>
+<span></span>
+<span></span>
+<span></span>
+<span></span></div>
+    
+
+</div>
+
+
+
+  <button id="form-close">
+    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25"  fill="currentColor" class="bi bi-x" viewBox="0 0 16 16">
+  <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708"/>
+</svg>
+  </button> 
+  
+  
+ </div>
+   
+    </div>
+
+
+    
+
+</dialog>
+
+
+
+
+
+<section class="section3" style="background-color: #F4F7F5">
+
+<div class="s3-1">
+
+    <div class="s3-i-1">⏱</div>
+     <div>
+                <h4>Weather-First Planning</h4>
+
+                <p>
+                    Routes get rebuilt around real forecasts,
+                    not locked months ahead.
+                </p>
+            </div>
+
+</div>
+
+
+<div class="s3-2">
+
+    <div>🏠</div>
+      <div>
+                <h4>Local-First Stays</h4>
+
+                <p>
+                    Family-run guesthouses and lodges over
+                    chain hotels, whenever we can.
+                </p>
+            </div>
+
+</div>
+
+
+<div class="s3-3">
+
+    <div>🧭</div>
+     <div>
+                <h4>A Guide On Every Trip</h4>
+
+                <p>
+                    Vetted, local, and reachable day or night
+                    while you're on route.
+                </p>
+            </div>
+
+</div>
+
+
+<div class="s3-4">
+
+    <div> ✓</div>
+     <div>
+                <h4>Book in Minutes</h4>
+
+                <p>
+                    A clear itinerary and a single price —
+                    no fine print to chase down.
+                </p>
+            </div>
+
+</div>
+
+    </section>
+
+
+<!-- crousal section -->
+
+<section class="images" id="images-c">
+
+<div class="slider" id="slider">
+
+
+ <div class="img-div">
+ <img src="https://images.pexels.com/photos/24604484/pexels-photo-24604484.jpeg">
+
+<div class="img-text">
+ <h1>Mountain Adventures</h1>
+<h3>Escape to the Mountains</h3>
+<p>Discovering breadthtaking landscapes,peaceful valleys,and unforgettable mountain adventures.
+    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non, distinctio eos molestiae ipsum
+     harum illum error perspiciatis neque illo similique eaque minus, perferendis corrupti repellat
+      nemo? Alias unde sunt necessitatibus.
+</p>
+</div>   
+</div>
+
+
+<div class="img-div">
+ <img src="https://images.pexels.com/photos/17440745/pexels-photo-17440745.jpeg">
+
+<div class="img-text">
+ <h1>Explore Monuments</h1>
+<h3>experience the history</h3>
+<p>Discovering breadthtaking landscapes,peaceful valleys,and unforgettable mountain adventures.
+    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non, distinctio eos molestiae ipsum
+     harum illum error perspiciatis neque illo similique eaque minus, perferendis corrupti repellat
+      nemo? Alias unde sunt necessitatibus.
+</p>
+</div>   
+</div>
+
+
+<div class="img-div">
+ <img src="https://images.pexels.com/photos/7348752/pexels-photo-7348752.jpeg">
+
+<div class="img-text">
+ <h1>travel together</h1>
+<h3>travel with family</h3>
+<p>Discovering breadthtaking landscapes,peaceful valleys,and unforgettable mountain adventures.
+    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non, distinctio eos molestiae ipsum
+     harum illum error perspiciatis neque illo similique eaque minus, perferendis corrupti repellat
+      nemo? Alias unde sunt necessitatibus.
+</p>
+</div>   
+</div>
+
+
+
+<div class="img-div">
+ <img src="https://images.pexels.com/photos/3364025/pexels-photo-3364025.jpeg">
+
+<div class="img-text">
+ <h1>Explore Solo</h1>
+<h3>Explore new places on your own</h3>
+<p>Discovering breadthtaking landscapes,peaceful valleys,and unforgettable mountain adventures.
+    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non, distinctio eos molestiae ipsum
+     harum illum error perspiciatis neque illo similique eaque minus, perferendis corrupti repellat
+      nemo? Alias unde sunt necessitatibus.
+</p>
+</div>   
+</div>
+
+
+</div>
+
+<button id="prev-btn">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+     viewBox="0 0 24 24" fill="none" stroke="currentColor"
+     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M15 18l-6-6 6-6"/>
+</svg>
+</button>
+
+<button id="next-btn">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+     viewBox="0 0 24 24" fill="none" stroke="currentColor"
+     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 18l6-6-6-6"/>
+</svg>
+</button>
+
+</section>
+
+
+
+<!-- section4 -->
+
+    <section class="section4">
+
+         <div class="s4-text-container">
+
+            <div class="s4-text">
+
+                <span class="s4text-span">
+                    Where to next
+                </span>
+
+                <h2>
+                    Top Destinations
+                </h2>
+
+                <p>
+                    Six regions our guides know on foot,
+                    not just on a map.
+                </p>
+
+            </div>
+
+
+            <a>
+                <span>
+                View All Destinations
+                </span>
+            </a>
+
+        </div>
+            
+        </div>
+
+<div class="card-container">
+
+<div class="cards">
+    <img src="https://images.unsplash.com/photo-1779610908286-7f4e7cfc6dca?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+    <h3 id="city">Shimla</h3>
+    <p>Manali is a beautiful hill station in Himachal Pradesh, known for its snowy mountains,
+         scenic valleys, adventure activities, and peaceful atmosphere.</p>
+
+    <div class="card-span">
+    <span class="card-span1">3days/2night</span>
+    <span id="price">Price:$1000/Night</span>
+</div>
+
+<div class="card-buttons">
+<button>Explore more  →</button>
+<button class="btn-info">Book Now</button>
+</div>
+</div>
+
+<div  class="cards">
+    <img src="https://images.unsplash.com/photo-1593181629936-11c609b8db9b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+    <h3 id="city">Manali</h3>
+    <p>Manali is a beautiful hill station in Himachal Pradesh, known for its snowy mountains,
+         scenic valleys, adventure activities, and peaceful atmosphere.</p>
+
+    <div class="card-span">
+    <span class="card-span1">3days/2night</span>
+    <span id="price">Price:$1000/Night</span>
+</div>
+
+<div class="card-buttons">
+<button>Explore more  →</button>
+<button class="btn-info">Book Now</button>
+</div>
+
+</div>
+
+<div  class="cards">
+    <img src="https://plus.unsplash.com/premium_photo-1697729690458-2d64ca777c04?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+    <h3 id="city">Theog</h3>
+    <p>Manali is a beautiful hill station in Himachal Pradesh, known for its snowy mountains,
+         scenic valleys, adventure activities, and peaceful atmosphere.</p>
+
+    <div class="card-span">
+    <span class="card-span1">3days/2night</span>
+    <span id="price">Price:$1000/Night</span>
+</div>
+
+<div class="card-buttons">
+<button>Explore more  →</button>
+<button class="btn-info">Book Now</button>
+</div>
+
+</div>
+
+<div  class="cards">
+    <img src="https://images.unsplash.com/photo-1579531403068-8d6fd2b3f45d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+    <h3 id="city">Spiti valley</h3>
+    <p>Manali is a beautiful hill station in Himachal Pradesh, known for its snowy mountains,
+         scenic valleys, adventure activities, and peaceful atmosphere.</p>
+
+   <div class="card-span">
+    <span class="card-span1">3days/2night</span>
+    <span id="price">Price:$1000/Night</span>
+</div>
+
+
+<div class="card-buttons">
+<button>Explore more  →</button>
+<button class="btn-info">Book Now</button>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- card2 -->
+
+<div class="card-container2" id="card-container2">
+
+<div class="cards2">
+    <img src="https://images.unsplash.com/photo-1779610908286-7f4e7cfc6dca?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+    <h3 id="city">Shimla</h3>
+    <p>Manali is a beautiful hill station in Himachal Pradesh, known for its snowy mountains,
+         scenic valleys, adventure activities, and peaceful atmosphere.</p>
+
+    <div class="card-span2">
+    <span class="card-span2-1">3days/2night</span>
+    <span id="price">Price:$1000/Night</span>
+</div>
+
+<div class="card-buttons2">
+<button>Explore more  →</button>
+<button class="btn-info">Book Now</button>
+</div>
+</div>
+
+<div  class="cards2">
+    <img src="https://images.unsplash.com/photo-1593181629936-11c609b8db9b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+    <h3 id="city">Manali</h3>
+    <p>Manali is a beautiful hill station in Himachal Pradesh, known for its snowy mountains,
+         scenic valleys, adventure activities, and peaceful atmosphere.</p>
+
+    <div class="card-span2">
+    <span class="card-span2-1">3days/2night</span>
+    <span id="price">Price:$1000/Night</span>
+</div>
+
+<div class="card-buttons2">
+<button>Explore more  →</button>
+<button class="btn-info">Book Now</button>
+</div>
+
+</div>
+
+<div  class="cards2">
+    <img src="https://plus.unsplash.com/premium_photo-1697729690458-2d64ca777c04?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+    <h3 id="city">Theog</h3>
+    <p>Manali is a beautiful hill station in Himachal Pradesh, known for its snowy mountains,
+         scenic valleys, adventure activities, and peaceful atmosphere.</p>
+
+    <div class="card-span2">
+    <span class="card-span2-1">3days/2night</span>
+    <span id="price">Price:$1000/Night</span>
+</div>
+
+<div class="card-buttons2">
+<button>Explore more  →</button>
+<button class="btn-info">Book Now</button>
+</div>
+
+</div>
+
+<div  class="cards2">
+    <img src="https://images.unsplash.com/photo-1579531403068-8d6fd2b3f45d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
+    <h3 id="city">Spiti valley</h3>
+    <p>Manali is a beautiful hill station in Himachal Pradesh, known for its snowy mountains,
+         scenic valleys, adventure activities, and peaceful atmosphere.</p>
+
+   <div class="card-span2">
+    <span class="card-span2-1">3days/2night</span>
+    <span id="price">Price:$1000/Night</span>
+</div>
+
+
+<div class="card-buttons2">
+<button>Explore more  →</button>
+<button class="btn-info">Book Now</button>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="load-btn">
+<button id="more-btn">
+    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-arrow-down-square-fill" viewBox="0 0 16 16">
+  <path d="M2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zm6.5 4.5v5.793l2.146-2.147a.5.5 0 0 1 .708.708l-3 3a.5.5 0 0 1-.708 0l-3-3a.5.5 0 1 1 .708-.708L7.5 10.293V4.5a.5.5 0 0 1 1 0"/>
+</svg>
+</button>
+
+
+<button id="less-btn">
+    <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-arrow-up-square-fill" viewBox="0 0 16 16">
+  <path d="M2 16a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2zm6.5-4.5V5.707l2.146 2.147a.5.5 0 0 0 .708-.708l-3-3a.5.5 0 0 0-.708 0l-3 3a.5.5 0 1 0 .708.708L7.5 5.707V11.5a.5.5 0 0 0 1 0"/>
+</svg>
+</button>
+</div>
+    </section>
+    
+    
+
+  <section class="section5">
+
+    <div class="s5-container">
+
+        <!-- Heading Section -->
+        <div class="s5-content">
+            <h3>Not Sure Where To Start?</h3>
+            <p>
+                Tell us how many days you have and places you like –
+                we'll sketch a route within a day.
+            </p>
+        </div>
+
+        <!-- Form Section -->
+        <div class="s5-booking">
+
+            <div class="s5-form">
+
+                <input type="email" name="email" id="s5-email"
+                    placeholder="Enter your email address">
+
+                <div class="s5-dates">
+                    <input type="date" name="date1" id="s5-date1">
+                    <input type="date" name="date2" id="s5-date2">
+                </div>
+
+            </div>
+
+            <button type="submit" name="s5-submit" id="s5-email">Start Planning →</button>
+
+        </div>
+
+    </div>
+
+</section>
+   
+<footer class="footer">
+
+    
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>Travel<span>Vista.</span></h2>
+            <p>
+                Explore the beauty of the world with us.
+                Discover amazing destinations and create
+                unforgettable memories.
+
+                 Explore the beauty of the world with us.
+                Discover amazing destinations and create
+                unforgettable memories.
+            </p>
+        </div>
+
+        
+
+        <div class="footer-links">
+            <h3>Popular Places</h3>
+            <a href="#">Manali</a>
+            <a href="#">Shimla</a>
+            <a href="#">Kasol</a>
+            <a href="#">Dharamshala</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Follow Us</h3>
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">YouTube</a>
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+        <p>© 2026 TravelVista. All rights reserved.</p>
+    </div>
+</footer>
+
+
+
+<script  src="timer.js" ></script>
+<script  src="popup.js" ></script>
+<script  src="more.js" ></script>
+<script  src="crousal.js" ></script>
+
+</body>
+</html>
